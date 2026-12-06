@@ -1,0 +1,16 @@
+# Lancer le serveur :   docker compose up --build
+# Joueurs sur d'autres machines : PUBLIC_HOST=<IP_de_la_machine_serveur> docker compose up --build
+services:
+  quizarena:
+    build: .
+    image: quizarena-server
+    container_name: quizarena-server
+    environment:
+      PUBLIC_HOST: ${PUBLIC_HOST:-localhost}
+    ports:
+      - "1099:1099"      # RMIRegistry
+      - "1100:1100"      # objet RMI
+      - "5000:5000"      # sockets TCP du jeu (SSL/TLS)
+      - "61616:61616"    # broker JMS (ActiveMQ)
+      - "9999:9999/udp"  # sockets UDP (compte a rebours, sondes)
+    restart: unless-stopped
