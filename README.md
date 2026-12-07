@@ -1,7 +1,7 @@
 # QuizArena — quiz multijoueur sur les systèmes répartis
 
 Mini-projet **Développement d'applications réparties** — LSI 3, Faculté des Sciences de Sfax, 2026-2027
-Binôme : _Nom1 Prénom1_ et _Nom2 Prénom2_ — Enseignantes : Amal ABID, Zeineb DAOUD
+Binôme : Ahmed Dammak et Mohamed Raye EL Aoui — Enseignantes : Amal ABID
 
 Des joueurs, sur une ou plusieurs machines, rejoignent une partie, reçoivent les questions en direct, répondent le plus vite possible (bonus de rapidité, de série, joker 50/50), discutent entre eux et suivent le classement en temps réel.
 
